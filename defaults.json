@@ -1,0 +1,5 @@
+{
+  "_help": "Fill from screenshots. owned: {itemId:true}, level: {itemId:number reached, 0 = not upgraded}. Left empty on purpose.",
+  "owned": {},
+  "level": {}
+}
